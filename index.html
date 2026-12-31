@@ -12,6 +12,8 @@
     body { font-family: 'Inter', sans-serif; }
     .font-serif { font-family: 'Playfair Display', serif; }
     .counter { font-variant-numeric: tabular-nums; }
+    .book-cover { transition: transform 0.3s ease; }
+    .book-cover:hover { transform: scale(1.03); }
   </style>
 </head>
 <body class="bg-slate-950 text-slate-100">
@@ -48,55 +50,49 @@
         <a href="#order" class="inline-block bg-amber-500 hover:bg-amber-400 text-slate-950 px-8 py-4 rounded-full font-semibold text-lg">Order Your Copy</a>
       </div>
       <div class="flex justify-center">
-        <!-- Replace with actual cover from Drive -->
-        <div class="w-80 h-[480px] bg-slate-800 rounded-lg shadow-2xl flex items-center justify-center border border-slate-700">
-          <div class="text-center p-8">
-            <div class="text-6xl mb-4">📖</div>
-            <p class="text-slate-400">Book Cover<br><span class="text-xs">(Upload from Drive assets)</span></p>
-          </div>
-        </div>
+        <img src="covers/main-cover.jpeg" alt="The St. Kitts Connection book cover" class="book-cover w-80 rounded-lg shadow-2xl border border-slate-700">
       </div>
     </div>
   </section>
 
   <!-- Order / Formats -->
   <section id="order" class="py-24 bg-slate-900">
-    <div class="max-w-5xl mx-auto px-6 text-center">
+    <div class="max-w-6xl mx-auto px-6 text-center">
       <h2 class="font-serif text-4xl mb-4">Choose Your Format</h2>
       <p class="text-slate-400 mb-12">Direct from the author. Full control. Instant digital delivery or print-on-demand shipping.</p>
       
       <div class="grid md:grid-cols-4 gap-6">
         <!-- Hardcover -->
-        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-amber-500 transition">
-          <div class="text-3xl mb-4">📕</div>
+        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-amber-500 transition flex flex-col">
+          <img src="covers/hardcover.jpg" alt="Hardcover" class="book-cover w-full h-48 object-cover rounded-lg mb-4">
           <h3 class="font-semibold mb-2">Hardcover</h3>
           <div class="text-3xl font-bold text-amber-400 mb-4">$29.99</div>
-          <p class="text-sm text-slate-400 mb-6">Premium binding. Ships in 5–7 days via Lulu POD.</p>
+          <p class="text-sm text-slate-400 mb-6 flex-grow">Premium binding. Ships in 5–7 days via Lulu POD.</p>
           <button onclick="startCheckout('hardcover')" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 py-3 rounded-full font-semibold">Buy Hardcover</button>
         </div>
         <!-- Paperback -->
-        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-amber-500 transition">
-          <div class="text-3xl mb-4">📗</div>
+        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-amber-500 transition flex flex-col">
+          <img src="covers/paperback.jpg" alt="Paperback" class="book-cover w-full h-48 object-cover rounded-lg mb-4">
           <h3 class="font-semibold mb-2">Paperback</h3>
           <div class="text-3xl font-bold text-amber-400 mb-4">$19.99</div>
-          <p class="text-sm text-slate-400 mb-6">Standard edition. Print-on-demand. Ships in 5–7 days.</p>
+          <p class="text-sm text-slate-400 mb-6 flex-grow">Standard edition. Print-on-demand. Ships in 5–7 days.</p>
           <button onclick="startCheckout('paperback')" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 py-3 rounded-full font-semibold">Buy Paperback</button>
         </div>
         <!-- eBook -->
-        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-amber-500 transition">
-          <div class="text-3xl mb-4">📱</div>
+        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-amber-500 transition flex flex-col">
+          <img src="covers/ebook.jpg" alt="eBook" class="book-cover w-full h-48 object-cover rounded-lg mb-4">
           <h3 class="font-semibold mb-2">eBook</h3>
           <div class="text-3xl font-bold text-amber-400 mb-4">$9.99</div>
-          <p class="text-sm text-slate-400 mb-6">Instant download (EPUB + PDF). Read on any device.</p>
+          <p class="text-sm text-slate-400 mb-6 flex-grow">Instant download (EPUB + PDF). Read on any device.</p>
           <button onclick="startCheckout('ebook')" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 py-3 rounded-full font-semibold">Buy eBook</button>
         </div>
         <!-- Audiobook -->
-        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-amber-500 transition">
-          <div class="text-3xl mb-4">🎧</div>
+        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-amber-500 transition flex flex-col">
+          <div class="w-full h-48 bg-slate-700 rounded-lg mb-4 flex items-center justify-center text-5xl">🎧</div>
           <h3 class="font-semibold mb-2">Audiobook</h3>
           <div class="text-3xl font-bold text-amber-400 mb-4">$14.99</div>
-          <p class="text-sm text-slate-400 mb-6">Coming soon / Instant download when available.</p>
-          <button onclick="startCheckout('audiobook')" class="w-full bg-slate-600 py-3 rounded-full font-semibold cursor-not-allowed">Coming Soon</button>
+          <p class="text-sm text-slate-400 mb-6 flex-grow">Coming soon / Instant download when available.</p>
+          <button class="w-full bg-slate-600 py-3 rounded-full font-semibold cursor-not-allowed">Coming Soon</button>
         </div>
       </div>
     </div>
@@ -157,15 +153,12 @@
   </footer>
 
   <script>
-    // Placeholder checkout — replace with real Stripe Checkout Session call
+    // Demo checkout — in production this calls a serverless function
     function startCheckout(format) {
-      alert(`Starting Stripe Checkout for ${format}.\n\nIn production this will:\n1. Create a Stripe Checkout Session\n2. On success, trigger Lulu Print API (physical) or generate secure download link (digital).`);
-      // Example: window.location = `/api/checkout?format=${format}`;
+      const prices = { hardcover: 2999, paperback: 1999, ebook: 999, audiobook: 1499 };
+      alert(`Demo: Starting Stripe Checkout for ${format} ($${(prices[format]/100).toFixed(2)}).\n\nIn the live site this will:\n1. Create a real Stripe Checkout Session on your account\n2. On success, trigger Lulu Print API for physical books or deliver a secure download for digital formats.`);
+      // Production: window.location = `/api/checkout?format=${format}`;
     }
-
-    // Simple counter animation (optional)
-    const counter = document.getElementById('booksSold');
-    // Could be updated via API or webhook later
   </script>
 </body>
 </html>

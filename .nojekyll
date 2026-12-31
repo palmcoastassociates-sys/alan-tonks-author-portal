@@ -1,0 +1,2 @@
+# Disable Jekyll processing for pure static site
+# This allows GitHub Pages to serve the HTML as-is.
