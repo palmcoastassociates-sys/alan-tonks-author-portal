@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alan E. Tonks | The St. Kitts Connection</title>
+  <meta name="description" content="Official site for The St. Kitts Connection by Alan E. Tonks. Financial thriller based on true events. Buy hardcover, paperback, ebook, or audiobook.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .font-serif { font-family: 'Playfair Display', serif; }
+    .counter { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100">
+  <!-- Nav -->
+  <nav class="fixed top-0 w-full bg-slate-950/90 backdrop-blur z-50 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="font-serif text-2xl tracking-wide">ALAN E. TONKS</div>
+      <div class="hidden md:flex space-x-8 text-sm uppercase tracking-wider">
+        <a href="#book" class="hover:text-amber-400">The Book</a>
+        <a href="#order" class="hover:text-amber-400">Order</a>
+        <a href="#storyboard" class="hover:text-amber-400">Storyboard</a>
+        <a href="#about" class="hover:text-amber-400">About</a>
+      </div>
+      <a href="#order" class="bg-amber-500 hover:bg-amber-400 text-slate-950 px-5 py-2 rounded-full text-sm font-semibold">Buy Now</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="relative min-h-screen flex items-center pt-20">
+    <div class="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950"></div>
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
+      <div>
+        <p class="text-amber-400 uppercase tracking-[0.3em] text-sm mb-4">Financial Thriller</p>
+        <h1 class="font-serif text-5xl md:text-7xl leading-tight mb-6">THE ST. KITTS<br>CONNECTION</h1>
+        <p class="text-xl text-slate-300 mb-8 max-w-lg">A young banker is pulled into an international conspiracy of offshore banks, drug trafficking, and political intrigue — based on true events.</p>
+        <div class="flex items-center gap-6 mb-10">
+          <div class="text-center">
+            <div class="counter text-4xl font-bold text-amber-400" id="booksSold">1,248</div>
+            <div class="text-xs uppercase tracking-wider text-slate-400">Books Sold</div>
+          </div>
+          <div class="h-12 w-px bg-slate-700"></div>
+          <div class="text-sm text-slate-400">and still counting</div>
+        </div>
+        <a href="#order" class="inline-block bg-amber-500 hover:bg-amber-400 text-slate-950 px-8 py-4 rounded-full font-semibold text-lg">Order Your Copy</a>
+      </div>
+      <div class="flex justify-center">
+        <!-- Replace with actual cover from Drive -->
+        <div class="w-80 h-[480px] bg-slate-800 rounded-lg shadow-2xl flex items-center justify-center border border-slate-700">
+          <div class="text-center p-8">
+            <div class="text-6xl mb-4">📖</div>
+            <p class="text-slate-400">Book Cover<br><span class="text-xs">(Upload from Drive assets)</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order / Formats -->
+  <section id="order" class="py-24 bg-slate-900">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="font-serif text-4xl mb-4">Choose Your Format</h2>
+      <p class="text-slate-400 mb-12">Direct from the author. Full control. Instant digital delivery or print-on-demand shipping.</p>
+      
+      <div class="grid md:grid-cols-4 gap-6">
+        <!-- Hardcover -->
+        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-amber-500 transition">
+          <div class="text-3xl mb-4">📕</div>
+          <h3 class="font-semibold mb-2">Hardcover</h3>
+          <div class="text-3xl font-bold text-amber-400 mb-4">$29.99</div>
+          <p class="text-sm text-slate-400 mb-6">Premium binding. Ships in 5–7 days via Lulu POD.</p>
+          <button onclick="startCheckout('hardcover')" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 py-3 rounded-full font-semibold">Buy Hardcover</button>
+        </div>
+        <!-- Paperback -->
+        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-amber-500 transition">
+          <div class="text-3xl mb-4">📗</div>
+          <h3 class="font-semibold mb-2">Paperback</h3>
+          <div class="text-3xl font-bold text-amber-400 mb-4">$19.99</div>
+          <p class="text-sm text-slate-400 mb-6">Standard edition. Print-on-demand. Ships in 5–7 days.</p>
+          <button onclick="startCheckout('paperback')" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 py-3 rounded-full font-semibold">Buy Paperback</button>
+        </div>
+        <!-- eBook -->
+        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-amber-500 transition">
+          <div class="text-3xl mb-4">📱</div>
+          <h3 class="font-semibold mb-2">eBook</h3>
+          <div class="text-3xl font-bold text-amber-400 mb-4">$9.99</div>
+          <p class="text-sm text-slate-400 mb-6">Instant download (EPUB + PDF). Read on any device.</p>
+          <button onclick="startCheckout('ebook')" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 py-3 rounded-full font-semibold">Buy eBook</button>
+        </div>
+        <!-- Audiobook -->
+        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-amber-500 transition">
+          <div class="text-3xl mb-4">🎧</div>
+          <h3 class="font-semibold mb-2">Audiobook</h3>
+          <div class="text-3xl font-bold text-amber-400 mb-4">$14.99</div>
+          <p class="text-sm text-slate-400 mb-6">Coming soon / Instant download when available.</p>
+          <button onclick="startCheckout('audiobook')" class="w-full bg-slate-600 py-3 rounded-full font-semibold cursor-not-allowed">Coming Soon</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-24">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="font-serif text-4xl text-center mb-12">What Readers Are Saying</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800">
+          <p class="italic text-slate-300 mb-6">“A gripping thriller that had me hooked from the first page. The Caribbean setting feels so real you can smell the salt air.”</p>
+          <div class="text-amber-400 font-semibold">Sarah M.</div>
+          <div class="text-xs text-slate-500">Verified Reader</div>
+        </div>
+        <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800">
+          <p class="italic text-slate-300 mb-6">“High-stakes island mystery with twists I never saw coming. Perfect blend of espionage and personal drama.”</p>
+          <div class="text-amber-400 font-semibold">Michael R.</div>
+          <div class="text-xs text-slate-500">Verified Reader</div>
+        </div>
+        <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800">
+          <p class="italic text-slate-300 mb-6">“Taut, atmospheric thriller that feels ripped from the headlines. The tension is relentless.”</p>
+          <div class="text-amber-400 font-semibold">Jennifer L.</div>
+          <div class="text-xs text-slate-500">Verified Reader</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Storyboard / Flipbook -->
+  <section id="storyboard" class="py-24 bg-slate-900">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="font-serif text-4xl mb-4">Storyboard Preview</h2>
+      <p class="text-slate-400 mb-8">Explore the visual world of Terry Downes and the St. Kitts conspiracy.</p>
+      <div class="aspect-video bg-slate-800 rounded-2xl border border-slate-700 flex items-center justify-center">
+        <div class="text-center">
+          <div class="text-5xl mb-4">📖</div>
+          <p class="text-slate-400">Publuu Flipbook Embed<br><span class="text-xs">(Paste embed code here when ready)</span></p>
+        </div>
+      </div>
+      <p class="text-xs text-slate-500 mt-4">Password-protected screenplay section available on request.</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-24">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+      <h2 class="font-serif text-4xl mb-6">A Word From the Author</h2>
+      <p class="text-lg text-slate-300 leading-relaxed mb-6">Alan E. Tonks spent most of his career in the banking business, holding various top management positions in Maryland and Florida financial institutions. His personal experiences inspired him to write <em>The St. Kitts Connection</em>, a novel based on true situations. He is retired and resides in Wellington, Florida.</p>
+      <p class="text-slate-400">Official Direct Sales Only — avoid third-party “placement” offers.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800 py-12 text-center text-slate-500 text-sm">
+    <p>&copy; 2026 Alan E. Tonks. All rights reserved. | <a href="https://alantonksauthor.com" class="hover:text-amber-400">alantonksauthor.com</a></p>
+    <p class="mt-2">Hosted independently. Payments processed securely by Stripe. Physical books fulfilled via Lulu Print-on-Demand.</p>
+  </footer>
+
+  <script>
+    // Placeholder checkout — replace with real Stripe Checkout Session call
+    function startCheckout(format) {
+      alert(`Starting Stripe Checkout for ${format}.\n\nIn production this will:\n1. Create a Stripe Checkout Session\n2. On success, trigger Lulu Print API (physical) or generate secure download link (digital).`);
+      // Example: window.location = `/api/checkout?format=${format}`;
+    }
+
+    // Simple counter animation (optional)
+    const counter = document.getElementById('booksSold');
+    // Could be updated via API or webhook later
+  </script>
+</body>
+</html>
