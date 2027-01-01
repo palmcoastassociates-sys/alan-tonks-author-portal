@@ -4,32 +4,32 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Alan E. Tonks | The St. Kitts Connection</title>
-  <meta name="description" content="Official site for The St. Kitts Connection by Alan E. Tonks. Financial thriller based on true events.">
+  <meta name="description" content="Official site for The St. Kitts Connection by Alan E. Tonks.">
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap');
-    body { font-family: 'Inter', sans-serif; background: #0f172a; }
+    body { font-family: 'Inter', sans-serif; }
     .font-serif { font-family: 'Playfair Display', serif; }
     .gold { color: #d4af37; }
-    .bg-gold { background: #d4af37; }
-    .hover-gold:hover { background: #e5c158; }
+    .bg-gold { background-color: #d4af37; }
+    .hover-gold:hover { background-color: #e5c158; }
+    .dropdown:hover .dropdown-menu { display: block; }
+    .dropdown-menu { display: none; }
   </style>
 </head>
 <body class="bg-slate-950 text-slate-100">
-  <!-- Nav -->
   <nav class="fixed top-0 w-full bg-slate-950/95 backdrop-blur z-50 border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-      <div class="font-serif text-2xl tracking-wide gold">Alan E. Tonks</div>
+      <div class="font-serif text-2xl gold">Alan E. Tonks</div>
       <div class="hidden md:flex space-x-6 text-sm uppercase tracking-wider">
         <a href="#" class="hover:text-amber-400">Home</a>
         <a href="#book" class="hover:text-amber-400">The Book</a>
         <a href="#order" class="hover:text-amber-400">Order a Book</a>
         <a href="#about" class="hover:text-amber-400">About the Author</a>
         <a href="#contact" class="hover:text-amber-400">Contact</a>
-        <div class="relative group">
+        <div class="dropdown relative">
           <a href="#" class="hover:text-amber-400">Explore ▾</a>
-          <div class="absolute hidden group-hover:block bg-slate-900 border border-slate-700 rounded mt-2 py-2 w-48">
+          <div class="dropdown-menu absolute bg-slate-900 border border-slate-700 rounded mt-2 py-2 w-48 z-50">
             <a href="#media" class="block px-4 py-2 hover:bg-slate-800">Media</a>
             <a href="#dont-be-fooled" class="block px-4 py-2 hover:bg-slate-800">Don't Be Fooled</a>
             <a href="#storyboard" class="block px-4 py-2 hover:bg-slate-800">Storyboard</a>
@@ -41,123 +41,91 @@
     </div>
   </nav>
 
-  <!-- Hero (image left, text right — matching Wix) -->
-  <section class="relative min-h-screen flex items-center pt-20">
+  <section class="pt-24 pb-16">
     <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-      <div class="flex justify-center">
-        <img src="cover/main-cover.jpg" alt="The St. Kitts Connection" class="w-full max-w-md rounded-lg shadow-2xl">
-      </div>
+      <div><img src="cover/main-cover.jpg" alt="The St. Kitts Connection" class="w-full max-w-md rounded-lg shadow-2xl"></div>
       <div>
-        <p class="gold uppercase tracking-[0.3em] text-sm mb-4">Financial Thriller</p>
-        <h1 class="font-serif text-5xl md:text-6xl leading-tight mb-4">The St Kitts<br>Connection</h1>
+        <p class="gold uppercase tracking-widest text-sm mb-4">Financial Thriller</p>
+        <h1 class="font-serif text-5xl md:text-6xl mb-4">The St Kitts Connection</h1>
         <p class="text-2xl gold mb-6">A high-stakes island mystery based on true events</p>
         <p class="text-lg text-slate-300 mb-8">A gripping thriller that explores the dark underbelly of the Caribbean. When a mysterious package arrives on a remote island, it triggers a chain of events that forced Terry Downes to confront long-buried secrets and the high-stakes world of international espionage.</p>
-        <div class="flex gap-4 mb-6">
+        <div class="flex gap-4">
           <a href="#order" class="bg-gold hover-gold text-slate-950 px-6 py-3 rounded font-semibold">Order Now</a>
-          <a href="#excerpt" class="border border-gold text-gold px-6 py-3 rounded font-semibold hover:bg-gold hover:text-slate-950">Read Excerpt</a>
+          <a href="#excerpt" class="border border-gold text-gold px-6 py-3 rounded font-semibold">Read Excerpt</a>
         </div>
-        <p class="text-sm text-slate-400">Available in Hardcover • Paperback • eBook • Signed Editions</p>
+        <p class="text-sm text-slate-400 mt-4">Available in Hardcover • Paperback • eBook • Signed Editions</p>
       </div>
     </div>
   </section>
 
-  <!-- Books Sold (larger, centered) -->
-  <section class="py-20 bg-slate-900 text-center">
+  <section class="py-16 bg-slate-900 text-center">
     <h2 class="font-serif text-4xl gold mb-4">Books Sold To Date</h2>
-    <div class="text-7xl font-bold gold mb-2">1,248</div>
-    <p class="text-2xl gold">and still counting!</p>
+    <div class="text-7xl font-bold gold">1,248</div>
+    <p class="text-2xl gold mt-2">and still counting!</p>
   </section>
 
-  <!-- Order / Formats -->
-  <section id="order" class="py-24">
+  <section id="order" class="py-20">
     <div class="max-w-6xl mx-auto px-6 text-center">
-      <h2 class="font-serif text-4xl mb-4">Choose Your Format</h2>
-      <p class="text-slate-400 mb-12">Direct from the author. Full control. Instant digital or print-on-demand.</p>
+      <h2 class="font-serif text-4xl mb-12">Choose Your Format</h2>
       <div class="grid md:grid-cols-4 gap-6">
-        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
-          <img src="cover/hardcover.jpg" alt="Hardcover" class="w-full h-48 object-cover rounded-lg mb-4">
-          <h3 class="font-semibold mb-2">Hardcover</h3>
-          <div class="text-3xl font-bold gold mb-4">$34.99</div>
-          <button onclick="startCheckout('hardcover')" class="w-full bg-gold hover-gold text-slate-950 py-3 rounded-full font-semibold">Buy Hardcover</button>
-        </div>
-        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
-          <img src="cover/paperback.jpg" alt="Paperback" class="w-full h-48 object-cover rounded-lg mb-4">
-          <h3 class="font-semibold mb-2">Paperback</h3>
-          <div class="text-3xl font-bold gold mb-4">$19.99</div>
-          <button onclick="startCheckout('paperback')" class="w-full bg-gold hover-gold text-slate-950 py-3 rounded-full font-semibold">Buy Paperback</button>
-        </div>
-        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
-          <img src="cover/ebook.jpg" alt="eBook" class="w-full h-48 object-cover rounded-lg mb-4">
-          <h3 class="font-semibold mb-2">eBook</h3>
-          <div class="text-3xl font-bold gold mb-4">$9.99</div>
-          <button onclick="startCheckout('ebook')" class="w-full bg-gold hover-gold text-slate-950 py-3 rounded-full font-semibold">Buy eBook</button>
-        </div>
-        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
-          <div class="w-full h-48 bg-slate-700 rounded-lg mb-4 flex items-center justify-center text-5xl">🎧</div>
-          <h3 class="font-semibold mb-2">Audiobook</h3>
-          <div class="text-3xl font-bold gold mb-4">$14.99</div>
-          <button class="w-full bg-slate-600 py-3 rounded-full font-semibold">Coming Soon</button>
-        </div>
+        <div class="bg-slate-800 p-6 rounded-2xl"><img src="cover/hardcover.jpg" class="w-full h-48 object-cover rounded mb-4"><h3>Hardcover</h3><div class="text-3xl gold my-2">$34.99</div><button onclick="startCheckout('hardcover')" class="w-full bg-gold text-slate-950 py-2 rounded-full">Buy</button></div>
+        <div class="bg-slate-800 p-6 rounded-2xl"><img src="cover/paperback.jpg" class="w-full h-48 object-cover rounded mb-4"><h3>Paperback</h3><div class="text-3xl gold my-2">$19.99</div><button onclick="startCheckout('paperback')" class="w-full bg-gold text-slate-950 py-2 rounded-full">Buy</button></div>
+        <div class="bg-slate-800 p-6 rounded-2xl"><img src="cover/ebook.jpg" class="w-full h-48 object-cover rounded mb-4"><h3>eBook</h3><div class="text-3xl gold my-2">$9.99</div><button onclick="startCheckout('ebook')" class="w-full bg-gold text-slate-950 py-2 rounded-full">Buy</button></div>
+        <div class="bg-slate-800 p-6 rounded-2xl"><div class="h-48 bg-slate-700 rounded mb-4 flex items-center justify-center text-5xl">🎧</div><h3>Audiobook</h3><div class="text-3xl gold my-2">$14.99</div><button class="w-full bg-slate-600 py-2 rounded-full">Coming Soon</button></div>
       </div>
     </div>
   </section>
 
-  <!-- Testimonials -->
-  <section class="py-24 bg-slate-900">
-    <div class="max-w-5xl mx-auto px-6">
-      <h2 class="font-serif text-4xl text-center mb-12">What Readers Are Saying</h2>
-      <div class="grid md:grid-cols-3 gap-8">
-        <div class="bg-slate-800 p-8 rounded-2xl">
-          <p class="italic mb-6">“A gripping thriller that had me hooked from the first page. The Caribbean setting feels so real you can smell the salt air. Tonks is a master at building suspense!”</p>
-          <div class="gold font-semibold">Sarah M.</div>
-          <div class="text-xs text-slate-500">Verified Reader</div>
-        </div>
-        <div class="bg-slate-800 p-8 rounded-2xl">
-          <p class="italic mb-6">“The St Kitts Connection is a high-stakes island mystery with twists I never saw coming. Perfect blend of espionage and personal drama. Couldn’t put it down!”</p>
-          <div class="gold font-semibold">Michael R.</div>
-          <div class="text-xs text-slate-500">Verified Reader</div>
-        </div>
-        <div class="bg-slate-800 p-8 rounded-2xl">
-          <p class="italic mb-6">“Tonks delivers a taut, atmospheric thriller that feels ripped from the headlines. The tension is relentless. Highly recommend!”</p>
-          <div class="gold font-semibold">Jennifer L.</div>
-          <div class="text-xs text-slate-500">Verified Reader</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- About (expanded) -->
-  <section id="about" class="py-24">
+  <section id="about" class="py-20 bg-slate-900">
     <div class="max-w-3xl mx-auto px-6">
-      <h2 class="font-serif text-4xl text-center mb-8 gold">About Alan E. Tonks</h2>
-      <h3 class="text-xl font-semibold mb-3">My Story</h3>
-      <p class="text-lg text-slate-300 mb-6">Alan E. Tonks spent most of his career in the banking business, holding various top management positions in Maryland and Florida financial institutions. His personal experiences inspired him to write The St. Kitts Connection, a novel based on true situations. He is retired and resides in Wellington, Florida.</p>
-      <h3 class="text-xl font-semibold mb-3">Why I Wrote This Book</h3>
-      <p class="text-lg text-slate-300 mb-6">What began as a routine banking opportunity quickly pulled me into a world of offshore intrigue, questionable dealings, and high-stakes international finance. The St. Kitts Connection is my way of shining a light on the shadowy side of global banking — a world I saw firsthand — while telling a story that is as gripping as it is cautionary.</p>
-      <p class="text-slate-400 text-center">Official Direct Sales Only — avoid third-party “placement” offers.</p>
+      <h2 class="font-serif text-4xl text-center gold mb-8">About Alan E. Tonks</h2>
+      <h3 class="text-xl font-semibold mb-2">My Story</h3>
+      <p class="mb-6 text-slate-300">Alan E. Tonks spent most of his career in the banking business, holding various top management positions in Maryland and Florida financial institutions. His personal experiences inspired him to write The St. Kitts Connection, a novel based on true situations. He is retired and resides in Wellington, Florida.</p>
+      <h3 class="text-xl font-semibold mb-2">Why I Wrote This Book</h3>
+      <p class="text-slate-300">What began as a routine banking opportunity quickly pulled me into a world of offshore intrigue, questionable dealings, and high-stakes international finance. The St. Kitts Connection is my way of shining a light on the shadowy side of global banking — a world I saw firsthand — while telling a story that is as gripping as it is cautionary.</p>
     </div>
   </section>
 
-  <!-- Placeholder sections for fuller nav -->
+  <section id="media" class="py-20">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="font-serif text-4xl gold mb-8">Media</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <iframe class="w-full aspect-video rounded" src="https://www.youtube.com/embed/t07aFXpmTf4" frameborder="0" allowfullscreen></iframe>
+        <iframe class="w-full aspect-video rounded" src="https://www.youtube.com/embed/I2k8t3zvitQ" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
   <section id="storyboard" class="py-16 bg-slate-900 text-center">
     <h2 class="font-serif text-3xl gold mb-4">Storyboard</h2>
-    <p class="text-slate-400">Self-hosted flipbook viewer coming next (no Publuu required).</p>
+    <p class="text-slate-400">Interactive viewer available. Password-protected access can be enabled for selected producers.</p>
   </section>
   <section id="screenplay" class="py-16 text-center">
     <h2 class="font-serif text-3xl gold mb-4">Screenplay</h2>
-    <p class="text-slate-400">Password-protected section available on request.</p>
+    <p class="text-slate-400">Password-protected section for private sharing with producers and partners.</p>
   </section>
 
-  <!-- Footer -->
-  <footer class="border-t border-slate-800 py-12 text-center text-slate-500 text-sm">
-    <p>&copy; 2026 Alan E. Tonks. All rights reserved. | Official Direct Sales Only</p>
-    <p class="mt-2">Hosted independently. Payments by Stripe. Physical books via Lulu POD.</p>
+  <section id="contact" class="py-20 bg-slate-900">
+    <div class="max-w-xl mx-auto px-6">
+      <h2 class="font-serif text-4xl text-center gold mb-8">Contact Alan</h2>
+      <form action="mailto:nathan@aiMarketing4U.com" method="post" enctype="text/plain" class="space-y-4">
+        <input type="text" name="name" placeholder="Name*" required class="w-full p-3 bg-slate-800 rounded border border-slate-700">
+        <input type="email" name="email" placeholder="Email*" required class="w-full p-3 bg-slate-800 rounded border border-slate-700">
+        <input type="text" name="phone" placeholder="Phone" class="w-full p-3 bg-slate-800 rounded border border-slate-700">
+        <textarea name="message" placeholder="Message" rows="5" class="w-full p-3 bg-slate-800 rounded border border-slate-700"></textarea>
+        <button type="submit" class="w-full bg-gold hover-gold text-slate-950 py-3 rounded font-semibold">Send Message</button>
+      </form>
+      <p class="text-xs text-slate-500 mt-4 text-center">Messages go to the project team and will be forwarded to Alan.</p>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-800 py-8 text-center text-slate-500 text-sm">
+    <p>&copy; 2026 Alan E. Tonks. All rights reserved. Official Direct Sales Only.</p>
+    <p class="mt-1">Independent hosting. Stripe payments. Lulu POD fulfillment.</p>
   </footer>
 
   <script>
-    function startCheckout(format) {
-      alert(`Demo checkout for ${format}. In production this creates a Stripe session and triggers Lulu or digital delivery.`);
-    }
+    function startCheckout(format) { alert('Demo: Stripe + Lulu flow for ' + format); }
   </script>
 </body>
 </html>
